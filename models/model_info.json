@@ -1,0 +1,30 @@
+{
+  "model_name": "RandomForestRegressor",
+  "target": "EnergyConsumption (kWh)",
+  "features": [
+    "ZoneID",
+    "AvgTemperature",
+    "Humidity",
+    "SpecialEvent",
+    "DayOfYear",
+    "Month",
+    "DayOfWeek",
+    "IsWeekend"
+  ],
+  "known_zones": [
+    "ZONE_01",
+    "ZONE_02",
+    "ZONE_03",
+    "ZONE_04",
+    "ZONE_05"
+  ],
+  "training_rows": 1460,
+  "testing_rows": 365,
+  "train_end_date": "2025-10-19",
+  "test_start_date": "2025-10-20",
+  "metrics": {
+    "mae_kwh": 38.244680095738815,
+    "rmse_kwh": 52.05983402145006,
+    "r2": 0.9833745543882199
+  }
+}

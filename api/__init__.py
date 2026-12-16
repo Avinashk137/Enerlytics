@@ -1,0 +1,1 @@
+"""ENERLYTICS FastAPI package."""
