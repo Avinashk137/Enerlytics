@@ -62,7 +62,7 @@ Enerlytics/
 
 ### Step 1: Clone the repository
 ```powershell
-git clone https://github.com/YOUR-USERNAME/Enerlytics.git
+git clone https://github.com/Avinashk137/Enerlytics.git
 cd Enerlytics
 ```
 
